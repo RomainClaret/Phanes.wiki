@@ -1,0 +1,6 @@
+# We are inventors, somehow...
+
+But we have invented something....
+
+## [Turn-based Multiplayer](https://developers.google.com/games/services/common/concepts/turnbasedMultiplayer)
+- Google is smart, so he is teaching us <3 

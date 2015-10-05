@@ -23,3 +23,13 @@ To achieve this project, the team has 30 hours per member, so 90 hours in total.
 - Klaug will be using Laravel installed on the local machine
 
 # Detailed Specifications
+
+## User management
+
+- Create a user
+- View user profile
+- Edit user profile
+- Upload avatar or use of gravatar
+- Delete user profile
+
+## 

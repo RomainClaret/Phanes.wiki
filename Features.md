@@ -44,5 +44,3 @@ Turn-by-turn server management
 - Pause timer
 - Resume timer
 - Restart timer
-
-# Server side

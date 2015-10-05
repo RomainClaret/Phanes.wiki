@@ -24,7 +24,7 @@ To achieve this project, the team has 30 hours per member, so 90 hours in total.
 
 # Detailed Specifications
 
-Please check out the [[features]].
+Please check out the [[features]] for a complete view of the game structure.
 
 ## Primary
 

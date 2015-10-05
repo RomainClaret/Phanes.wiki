@@ -13,6 +13,11 @@ At the end of the project, somewhere between the 7th and 18th December, the appl
  - Choose a forge
  - Signup
 
+- For the 7st October:
+ - Create a specification
+ - Interface mockup
+ - Server structure on paper
+
 # Means
 
 To achieve this project, the team has 30 hours per member, so 90 hours in total.

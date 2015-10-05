@@ -13,17 +13,22 @@ The context for those features can be found in [[the game]] section of the wiki.
 Energy, Food, Water, Time by turn
 
 - View global resources
-- Remove global resources
-- Add global resources
+- Consume global resource
+- Create global resource
+- Modify global resource
 
 # Individual resources management
 
 Action points, Reputation, Inventory, Health, Hunger, Thirst, Focus
 
 - View individual resources
-- Remove individual resources
-- Add individual resources
+- Consume individual resource
+- Create individual resource
+- Modify individual resource
 
-# Combat
+# Protection & Combat
 
-
+- View available units
+- Create units
+- Destroy units
+- Assign units

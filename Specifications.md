@@ -24,12 +24,8 @@ To achieve this project, the team has 30 hours per member, so 90 hours in total.
 
 # Detailed Specifications
 
-## User management
+Please check out the [[features]].
 
-- Create a user
-- View user profile
-- Edit user profile
-- Upload avatar or use of gravatar
-- Delete user profile
+## Primary
 
-## 
+## Secondary

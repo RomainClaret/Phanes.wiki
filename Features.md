@@ -24,7 +24,6 @@ Action points, Reputation, Inventory, Health, Hunger, Thirst, Focus
 - View individual resources
 - Consume individual resource
 - Create individual resource
-- Modify individual resource
 
 # Protection & Combat
 
@@ -32,3 +31,18 @@ Action points, Reputation, Inventory, Health, Hunger, Thirst, Focus
 - Create units
 - Destroy units
 - Assign units
+
+# Game management
+
+Turn-by-turn server management
+
+- Global timer
+- Force time synchronization with clients
+- Increase timer
+- Decrease timer
+- Modify timer
+- Pause timer
+- Resume timer
+- Restart timer
+
+# Server side

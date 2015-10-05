@@ -1,6 +1,6 @@
 # Objectives
 
-The project has for goal to build a web application with the Laravel framework until mid-December 2015.
+The project has for goal to build a web application with the Laravel framework until mid-December 2015. Go here for [[the game]]'s description and scenario.
 
 # Expectations
 
@@ -13,7 +13,7 @@ At the end of the project, somewhere between the 7th and 18th December, the appl
  - Choose a forge
  - Signup
 
-- For the 7st October:
+- For the 7th October:
  - Create a specification
  - Interface mockup
  - Server structure on paper

@@ -1,13 +1,13 @@
 # Objectives
 
-The project has for goal to build a web application with the Laravel framework until mid December 2015.
+The project has for goal to build a web application with the Laravel framework until mid-December 2015.
 
 # Expectations
 
-In the end of the project, somewhere between the 7th and 18th december, the application should be deployed on the server, and a presentation of 20 mins will be given as well.
+At the end of the project, somewhere between the 7th and 18th December, the application should be deployed on the server, and a presentation of 20 mins will be given as well.
 
 ## The calendar:
-- Before the 1st october:
+- Before the 1st October:
  - Create the team
  - Choose a project
  - Choose a forge
@@ -55,6 +55,11 @@ Please check out the [[features]] for a complete view of the game structure.
  - View available units
  - Create units
 
+- Game management
+ - Global timer
+ - Force time synchronization with clients
+ - Restart timer
+
 ## Secondary
 
 - User management
@@ -72,3 +77,10 @@ Please check out the [[features]] for a complete view of the game structure.
 - Protection & Combat
  - Destroy units
  - Assign units
+
+- Game management
+ - Increase timer
+ - Decrease timer
+ - Modify timer
+ - Pause timer
+ - Resume timer

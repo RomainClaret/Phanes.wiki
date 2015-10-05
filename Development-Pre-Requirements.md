@@ -19,3 +19,5 @@
 - `composer global require "laravel/installer=~1.1"`
 - To create a projet do: `laravel new someProjectName`
 - You can also use the project creator with: `composer create-project laravel/laravel --prefer-dist`
+
+## [Nitrous](http://nitrous.io)

@@ -8,6 +8,7 @@ A turn-based multiplayer video game project in [HTML5](http://www.w3.org/TR/html
 - [[Current Status]]
 - [[Mockup]]
 - [[Specifications]]
+- [[Work Log]]
 - [[Milestones]]
 - [[Features]]
 - [[Versions]]

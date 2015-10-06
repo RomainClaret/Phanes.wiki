@@ -16,3 +16,5 @@ A turn-based multiplayer video game project in [HTML5](http://www.w3.org/TR/html
 - [[Library]]
 - [[The Team]]
 - [[Development Pre-Requirements]]
+
+![Wake Up - Phanes](http://imgur.com/download/f4rDqFH/)

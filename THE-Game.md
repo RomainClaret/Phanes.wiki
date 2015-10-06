@@ -25,7 +25,7 @@ It's a multiplayer turn-based strategy game. Each turn is the same for all playe
 
 ## Gameplay
 
-Each player has a specific amount of action points rested at each Tick of the server. The player can use those action points to take decisions and actions for the community or/and the spaceship.
+Each player has a specific amount of action points reseted at each Tick of the server. The player can use those action points to take decisions and actions for the community or/and the spaceship.
 
 ### Inside the vessel
 

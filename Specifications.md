@@ -76,7 +76,7 @@ Please check out the [[features]] for a complete view of the game structure.
 
 - Global resources management
  - Time by turn
- - Modify global resource
+ - Fake global resource
 
 - Individual resources management
  - Reputation

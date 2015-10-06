@@ -1,1 +1,1 @@
-![asd](http://imgur.com/download/2xCQv6l/)
+![Time is running out! - Phanes](http://imgur.com/download/2xCQv6l/)

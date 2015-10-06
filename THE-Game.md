@@ -69,7 +69,8 @@ Space engineering and combats in space.
 * Combat are collective, unities are put together. When a player decides to create a unit, the global resources of the community are used and the unit is deploy.
 
 ## Frontend
+(here will be a mockup of the interface)
+
 
 ## Backend
-
-## Stuff....
+(here will be a mockup of the interface if any)

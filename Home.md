@@ -10,6 +10,7 @@ A turn-based multiplayer video game project in [HTML5](http://www.w3.org/TR/html
 - [[Specifications]]
 - [[Work Logs]]
 - [[Project follow-up]]
+- [[Gantt Diagram]]
 - [[Milestones]]
 - [[Features]]
 - [[Versions]]

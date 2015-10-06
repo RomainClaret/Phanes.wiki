@@ -1,5 +1,5 @@
 # Week 38
-The team was formed.
+- The team was formed.
 
 # Week 39
 - Each team member came with an idea. Phanes, Space Shooter, and Educational Coding.

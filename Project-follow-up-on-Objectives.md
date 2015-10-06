@@ -30,4 +30,4 @@ Category|Description|Estimated Time|Completion Temps|Velocity|Priority|Status|Do
 - Actual Velocity: 1:1
 - 92 hours planned only primaries, 120:30 hours including secondary for 16:30 hours done
 
-The [gantt diagramm](https://app.ganttpro.com/shared/token/733e70d6abf4e620e39f5d86226f05855e014be7032cb6cd83c8a6e750285eb2), the [[features]] page, and the [[specifications]] page show the details for each theme displayed here.
+The [gantt diagramm](https://app.ganttpro.com/shared/token/733e70d6abf4e620e39f5d86226f05855e014be7032cb6cd83c8a6e750285eb2), the [[features]] page, and the [[specifications]] page show details for each objectives displayed here.

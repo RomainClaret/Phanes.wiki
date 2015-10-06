@@ -31,26 +31,26 @@ Each player has a specific amount of action points rested at each Tick of the se
 
 Resources and Community management.
 
-* Global Resources
- * Energy: all actions using spaceship's tools are using energy
- * Food
- * Water
- * Time by turn: the time is manipulable
+- Global Resources
+ - Energy: all actions using spaceship's tools are using energy
+ - Food
+ - Water
+ - Time by turn: the time is manipulable
 
-* Individual Resources
- * Action points: players have a specific amount of points to distribute between ticks
- * Reputation: points used for diplomatic actions
- * Inventory: storage
- * Physical state: life statistics
+- Individual Resources
+ - Action points: players have a specific amount of points to distribute between ticks
+ - Reputation: points used for diplomatic actions
+ - Inventory: storage
+ - Physical state: life statistics
 
-* Optional Actions
- * Make energy
- * Make food
- * Make water
- * Consume food
- * Consume water
- * Make space bots
- * Manipulate time: change the lenght of the tick
+- Optional Actions
+ - Make energy
+ - Make food
+ - Make water
+ - Consume food
+ - Consume water
+ - Make space bots
+ - Manipulate time: change the lenght of the tick
 
 * Base actions: undergo of actions to each player
  * Hunger
@@ -71,6 +71,23 @@ Space engineering and combats in space.
 ## Frontend
 (here will be a mockup of the interface)
 
+- Shows the current global resources.
+- Shows the current individual resources of the user.
+- Shows the graph and statistics for previous turns for global resources.
+- Shows the actions that can be done by the user.
+- Shows the actions selected by the user.
+- Interaction by the user on the actions (add, delete).
+- Shows the profile of the user.
+- Shows the global status of the Vessel.
+- Shows the units protecting the Vessel.
+- Shows the distance (number of turns) with the incoming enemies.
+- Shows the latency between the server and client.
 
 ## Backend
 (here will be a mockup of the interface if any)
+
+- Restart server
+- Force disconnection of a user (un-synchronization)
+- Start / Stop / Restart global turn timer
+- Give / Remove global resources
+- Give / Remove individual resources of a user

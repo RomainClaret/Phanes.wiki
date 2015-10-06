@@ -28,4 +28,6 @@ Category|Description|Estimated Time|Completion Temps|Velocity|Priority|Status|Do
 |Dev|Game management Secondary|10h|0h|x:x|1|Unassigned|-|
 
 - Actual Velocity: 1:1
-- 92 hours planned only for primary, 120:30 hours including secondary for 16:30 hours done
+- 92 hours planned only primaries, 120:30 hours including secondary for 16:30 hours done
+
+The [gantt diagramm](https://app.ganttpro.com/shared/token/733e70d6abf4e620e39f5d86226f05855e014be7032cb6cd83c8a6e750285eb2) shows the details for each theme displayed here.

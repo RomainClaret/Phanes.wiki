@@ -1,5 +1,31 @@
-Category|Description|Estimated Time|Completion Temps|Velocity|Priority|Status
-:-- | :-- | :-- | :-- | :-- | :-- | :--
-|Conception|Define application's architecture|2h|2h|undetermined|Very High|Started|
-|Conception|Create the project objectives and timings|2h|0h|undetermined|Very High|Started|
+- Last Update: 06-10-2015
+- **Primary in bold**
+- Maximum Priority: 1
+- Optional Priority: 5
 
+Category|Description|Estimated Time|Completion Temps|Velocity|Priority|Status|Done by
+:-- | :-- | :-- | :-- | :-- | :-- | :-- | :--
+|Admin|Create Wiki|0h30|0h30|1:1|1|Done|Romain|
+|Admin|Gantt Diagram|2h|2h|1:1|1|Done|Romain|
+|Admin|Project Description|2h|2h|1:1|1|Done|Romain|
+|Admin|Report|6h|0h|x:x|1|Unassigned|Team|
+|Admin|Presentation|4h|0h|x:x|1|Unassigned|Team|
+|Conception|Specifications & Features|2h|2h|1:1|1|Done|Romain|
+|Conception|State of Art & Library & Development Pre-Requirements|2h|2h|1:1|1|Done|Romain|
+|Conception|Interface Mockup|2h|4h|x:x|1|In progress|Romain|
+|Conception|Conceptual Data Model|4h|4h|x:x|1|In progress|Nils|
+|Conception|Physical Data Model|4h|0h|x:x|1|In progress|Nils|
+|Conception|Class Diagramm|4h|0h|x:x|1|In progress|Nils|
+|Dev|**User management**|2h|0h|undetermined|5|Unassigned|-|
+|Dev|User management Secondary|1h|0h|undetermined|1|Unassigned|-|
+|Dev|**Global resources management**|15h|0h|undetermined|5|Unassigned|-|
+|Dev|Global resources management Secondary|5h|0h|undetermined|1|Unassigned|-|
+|Dev|**Individual resources management**|10h|0h|undetermined|5|Unassigned|-|
+|Dev|Individual resources management Secondary|5h|0h|undetermined|1|Unassigned|-|
+|Dev|**Protection & Combat**|15h|0h|undetermined|5|Unassigned|-|
+|Dev|Protection & Combat Secondary|5h|0h|undetermined|1|Unassigned|-|
+|Dev|**Game management**|20h|0h|undetermined|5|Unassigned|-|
+|Dev|Game management Secondary|10h|0h|undetermined|1|Unassigned|-|
+
+- Actual Velocity: 1:1
+- 92 hours planned only for primary, 120:30 hours including secondary for 16:30 hours done

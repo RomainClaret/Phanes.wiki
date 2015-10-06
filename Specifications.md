@@ -7,6 +7,7 @@ The project has for goal to build a web application with the Laravel framework u
 At the end of the project, somewhere between the 7th and 18th December, the application should be deployed on the server, and a presentation of 20 mins will be given as well.
 
 ## The calendar:
+
 - 17th September:
  - Making up a team and project
 
@@ -17,6 +18,8 @@ At the end of the project, somewhere between the 7th and 18th December, the appl
  - End of project
  - Presentation
  - Project Report
+
+More information on the [Gantt Diagramm](https://app.ganttpro.com/shared/token/733e70d6abf4e620e39f5d86226f05855e014be7032cb6cd83c8a6e750285eb2)
 
 # Means
 

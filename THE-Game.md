@@ -91,3 +91,17 @@ Space engineering and combats in space.
 - Start / Stop / Restart global turn timer
 - Give / Remove global resources
 - Give / Remove individual resources of a user
+
+# Storyboard
+
+## The story repeat itself. A new start is in approach. Phanes is powering up...
+![Solar power is the key to life...](http://i.imgur.com/ASWxfLB.jpg)
+
+## Enough power has been gathered. Life can reboot...
+![Clones are key to keep the humanity alive...](http://i.imgur.com/Ag2uOnB.jpg)
+
+## It's time to wake up, human. It's time. Make your ancestors proud and continue to live!
+![Hard to wake up...](http://i.imgur.com/oe3D3wW.jpg)
+
+## Now it's time...
+![Get up and Walk...](http://imgur.com/download/XDO3lDO/)

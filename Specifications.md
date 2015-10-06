@@ -7,16 +7,16 @@ The project has for goal to build a web application with the Laravel framework u
 At the end of the project, somewhere between the 7th and 18th December, the application should be deployed on the server, and a presentation of 20 mins will be given as well.
 
 ## The calendar:
-- Before the 1st October:
- - Create the team
- - Choose a project
- - Choose a forge
- - Signup
+- 17th September:
+ - Making up a team and project
 
-- For the 7th October:
- - Create a specification
- - Interface mockup
- - Server structure on paper
+- 1st October:
+ - Project Fire Up
+
+- For the 7th December:
+ - End of project
+ - Presentation
+ - Project Report
 
 # Means
 

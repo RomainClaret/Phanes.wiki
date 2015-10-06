@@ -16,7 +16,7 @@ To help humans survive, the spaceship is equipped of the tools to respond to the
 
 ### Outside the vessel
 
-Despite the vessel clocking, the vessel is subject to hostile attacks from the mechanical life form.
+Despite the vessel cloaking, the vessel is subject to hostile attacks from the mechanical life form.
 In response to this threat, the engineers made different space bot to combat and defend the vessel from intrusion and the destruction of PHANES and the last humans.
 
 ## Game type

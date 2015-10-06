@@ -5,7 +5,7 @@ A turn-based multiplayer video game project in [HTML5](http://www.w3.org/TR/html
 # Index
 - [[THE Game]]
 - [[State of Art]]
-- [[Mockup]]
+- [[Mockups]]
 - [[Specifications]]
 - [[Work Logs]]
 - [[Project follow-up on Objectives]]

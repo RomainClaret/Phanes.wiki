@@ -8,6 +8,7 @@ Category|Description|Estimated Time|Completion Temps|Velocity|Priority|Status|Do
 |Admin|**Create Wiki**|0h30|0h30|1:1|1|Done|Romain|
 |Admin|**Gantt Diagram**|2h|2h|1:1|1|Done|Romain|
 |Admin|**Project Description**|2h|2h|1:1|1|Done|Romain|
+|Admin|**Objectives**|1h|1h|1:1|1|Done|Romain|
 |Admin|**Report**|6h|0h|x:x|1|Unassigned|Team|
 |Admin|**Presentation**|4h|0h|x:x|1|Unassigned|Team|
 |Conception|**Specifications & Features**|2h|2h|1:1|1|Done|Romain|
@@ -28,6 +29,6 @@ Category|Description|Estimated Time|Completion Temps|Velocity|Priority|Status|Do
 |Dev|Game management Secondary|10h|0h|x:x|1|Unassigned|-|
 
 - Actual Velocity: 1:1
-- 92 hours planned only primaries, 120:30 hours including secondary for 16:30 hours done
+- 93 hours planned only primaries, 120:30 hours including secondary for 17:30 hours done
 
 The [gantt diagramm](https://app.ganttpro.com/shared/token/733e70d6abf4e620e39f5d86226f05855e014be7032cb6cd83c8a6e750285eb2), the [[features]] page, and the [[specifications]] page show details for each objectives displayed here.

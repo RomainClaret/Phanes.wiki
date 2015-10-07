@@ -50,13 +50,13 @@ Resources and Community management.
  - Consume food
  - Consume water
  - Make space bots
- - Manipulate time: change the lenght of the tick
+ - Manipulate time: change the length of the tick
 
 * Base actions: undergo of actions to each player
  * Hunger
  * Thirst
- * Random tick lenght modifications: events such as the spaceship goes close to a black hole.
- * Energy consomation by the spaceship
+ * Random tick length modifications: events such as the spaceship goes close to a black hole.
+ * Energy consumption by the spaceship
 
 ### Outside the vessel
 
@@ -67,6 +67,8 @@ Space engineering and combats in space.
 * Combats resolve instantly. (between two turns)
 * Some type of unities are stronger against other. (not a transitive mechanism)
 * Combat are collective, unities are put together. When a player decides to create a unit, the global resources of the community are used and the unit is deploy.
+
+## Rules
 
 ## Frontend
 (here will be a mockup of the interface)

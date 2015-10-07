@@ -1,5 +1,5 @@
 # Mockup prototype of the interface
-![Hello Master! Help me to stay alive.](http://imgur.com/download/UxdPEjV/)
+![Hello Master! Help me to stay alive.](http://imgur.com/download/a6pG09d/)
 
 # Mixed up parts for prototype interface
 

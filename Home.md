@@ -7,7 +7,6 @@ A turn-based multiplayer video game project.
 - [[State of Art]]
 - [[Mockups]]
 - [[Specifications]]
-- [[Milestones]]
 - [[Features]]
 - [[Versions]]
 - [[Library]]
